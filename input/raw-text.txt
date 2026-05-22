@@ -1,0 +1,127 @@
+================================================================
+ INTERNAL COMMUNICATIONS LOG — ALU TECH SUPPORT PORTAL
+ Export Date: 2024-11-14 | System: Helpdesk v3.2 | CONFIDENTIAL
+================================================================
+
+--- TICKET #00412 | Priority: HIGH | Opened: 09:32 AM ---
+Assigned Agent: support-bot@alueducation.com
+Submitted by: kwame.asante@alumni.alueducation.com
+
+Hi team, I'm unable to log into the portal. I've tried resetting via
+https://portal.alueducation.com/reset-password?token=abc123&uid=99123
+and also checked the FAQ at https://help.alueducation.com/faq#login-issues
+
+My student number is attached. Please contact me on +1 (800) 555-0192 or
+alternatively reach my advisor at +250 788 123 456.
+
+Payment for the semester was processed — card ending in 4111 1111 1111 1111
+(exp 12/26). If there's a refund, please credit back $1,250.00.
+
+Meeting reschedule request: can we move from 2:30 PM to either 09:15 AM
+or 14:00? I'm flexible.
+
+Thanks,
+Kwame
+
+--- TICKET #00413 | Priority: MEDIUM | Opened: 11:05 AM ---
+From: chidi.obi@si.alueducation.com
+To: admissions@alueducation.com
+
+Forwarding a student inquiry. Original message below:
+
+  -----Original Message-----
+  From: amara.nwosu.2023@gmail.com
+  Sent: Wednesday, November 13, 2024 6:14 PM
+  Subject: Re: Application Status - ALU Rwanda Campus
+
+  Hello,
+
+  I applied for the BSc Computer Science program. My application ref is
+  ALU-2024-09871. Could someone confirm receipt? I also paid the application
+  fee of €75.00 via card 5500 0000 0000 0004 on Nov 12.
+
+  I can be reached at amara.nwosu.2023@gmail.com or +234 801 234 5678.
+  My WhatsApp is the same number.
+
+  My LinkedIn: https://www.linkedin.com/in/amara-nwosu-dev
+
+  Best,
+  Amara
+
+--- TICKET #00414 | Priority: LOW | Opened: 02:17 PM ---
+Reported by: system-monitor@alueducation.com
+
+AUTOMATED ALERT: Suspicious form submission detected.
+
+The following inputs were flagged during intake validation:
+
+  [FIELD: email]     admin@alueducation.com' OR '1'='1
+  [FIELD: email]     " onmouseover="alert('xss')" email@alueducation.com
+  [FIELD: card]      4111-1111-1111-AAAA
+  [FIELD: card]      0000000000000000
+  [FIELD: url]       javascript:alert('xss')
+  [FIELD: url]       http://<script>evil.com</script>
+  [FIELD: phone]     +1 (000) 000-0000
+  [FIELD: phone]     ##################
+
+These inputs have been quarantined. No further action taken automatically.
+Review recommended.
+
+--- TICKET #00415 | Priority: MEDIUM | Opened: 03:45 PM ---
+From: fatima.diallo@alueducation.com
+To: finance@alueducation.com
+
+Please see the outstanding invoices for Q4:
+
+  - Vendor: TechBooks Ltd.   Amount: $3,400.50   Due: 2024-12-01
+  - Vendor: HostingPro Inc.  Amount: $850.00      Due: 2024-11-30
+  - Vendor: SafeCloud        Amount: £1,200.00    Due: 2024-12-15
+
+Wire transfer confirmed for card 3714 496353 98431 (Amex). 
+Backup card on file: 6011 0009 9013 9424.
+
+Contact for billing queries: billing@techbooks-ltd.com or
+accounts@hostingpro.io
+
+For urgent matters call: +44 20 7946 0958 (UK office) or
++1-212-555-0174 (US office) during business hours 9:00 AM - 6:00 PM GMT.
+
+--- TICKET #00416 | Spam/Noise | Opened: 04:00 PM ---
+From: noreply@randomdomain.xyz
+
+Check out these deals!!! #BlackFriday #TechSale #ALU2024
+
+Visit http://totally-legit-deals.biz/promo?id=99&ref=spam
+Or try our app at https://apps.example.com/download
+
+Contact us at deals@randomdomain.xyz (NOT a valid ALU address)
+Call: 555-GET-RICH (invalid number format test)
+
+Prices slashed: $0.99 items! Also ¥5,000 electronics! CAD $29.99 bundles!
+
+Credit card required: 1234 5678 9012 3456 (test data - invalid)
+Time-limited offer ends at 11:59 PM tonight!
+
+--- TICKET #00417 | Internal | Opened: 04:30 PM ---
+From: devteam@si.alueducation.com
+To: all-staff@alueducation.com
+
+Heads up: our new API endpoint went live today at:
+  https://api.alueducation.com/v2/students?format=json&auth=bearer
+
+Documentation available at:
+  https://docs.alueducation.com/api/v2#authentication
+
+Please update your integration configs. If you see 403 errors, contact
+devteam@si.alueducation.com before 5:00 PM EAT today.
+
+Also tagging relevant stakeholders: #DevUpdate #APIv2 #SystemMigration
+
+HTML snippets from the old portal (for migration reference):
+  <div class="student-card">
+  <p class="info-text">Student Info</p>
+  <input type="email" name="student_email" />
+  <br/>
+  </div>
+
+--- END OF LOG ---

@@ -1,0 +1,109 @@
+{
+  "emails": {
+    "all_valid": [
+      "k***@alumni.alueducation.com",
+      "c***@si.alueducation.com",
+      "d***@si.alueducation.com"
+    ],
+    "alu_staff": [],
+    "alu_alumni": [
+      "k***@alumni.alueducation.com"
+    ],
+    "alu_si": [
+      "c***@si.alueducation.com",
+      "d***@si.alueducation.com"
+    ],
+    "external": []
+  },
+  "urls": [
+    "https://portal.alueducation.com/reset-password?token=abc123&uid=99123",
+    "https://help.alueducation.com/faq#login-issues",
+    "https://www.linkedin.com/in/amara-nwosu-dev",
+    "http://totally-legit-deals.biz/promo?id=99&ref=spam",
+    "https://apps.example.com/download",
+    "https://api.alueducation.com/v2/students?format=json&auth=bearer",
+    "https://docs.alueducation.com/api/v2#authentication"
+  ],
+  "phone_numbers": [
+    "2024-11-14",
+    "+1 (800) 555-0192",
+    "+250 788 123 456",
+    "4111 1111 1111",
+    "2024-09871",
+    "5500 0000 0000",
+    "+234 801 234 5678",
+    "4111-1111-1111",
+    "+1 (000) 000-0000",
+    "2024-12-01",
+    "2024-11-30",
+    "2024-12-15",
+    "3714 496353",
+    "6011 0009 9013",
+    "+44 20 7946 0958",
+    "+1-212-555-0174",
+    "1234 5678 9012"
+  ],
+  "credit_cards": [
+    "**** **** **** 1111",
+    "**** **** **** 0004",
+    "**** **** **** 8431",
+    "**** **** **** 9424"
+  ],
+  "times": {
+    "12_hour": [
+      "2:30 PM",
+      "09:15 AM",
+      "6:14 PM",
+      "9:00 AM",
+      "6:00 PM",
+      "11:59 PM",
+      "5:00 PM"
+    ],
+    "24_hour": [
+      "14:00"
+    ]
+  },
+  "html_tags": [
+    "<div class=\"student-card\">",
+    "<p class=\"info-text\">",
+    "</p>",
+    "<input type=\"email\" name=\"student_email\" />",
+    "<br/>",
+    "</div>"
+  ],
+  "hashtags": [
+    "#BlackFriday",
+    "#TechSale",
+    "#ALU2024",
+    "#DevUpdate",
+    "#APIv2",
+    "#SystemMigration"
+  ],
+  "currency_amounts": [
+    "$1,250.00",
+    "€75.00",
+    "$3,400.50",
+    "$850.00",
+    "£1,200.00",
+    "$0.99",
+    "¥5,000",
+    "$29.99"
+  ],
+  "security": {
+    "quarantined_lines": [
+      "--- TICKET #00412 | Priority: HIGH | Opened: 09:32 AM ---",
+      "--- TICKET #00413 | Priority: MEDIUM | Opened: 11:05 AM ---",
+      "-----Original Message-----",
+      "--- TICKET #00414 | Priority: LOW | Opened: 02:17 PM ---",
+      "[FIELD: email]     admin@alueducation.com' OR '1'='1",
+      "[FIELD: email]     \" onmouseover=\"alert('xss')\" email@alueducation.com",
+      "[FIELD: url]       javascript:alert('xss')",
+      "[FIELD: url]       http://<script>evil.com</script>",
+      "--- TICKET #00415 | Priority: MEDIUM | Opened: 03:45 PM ---",
+      "--- TICKET #00416 | Spam/Noise | Opened: 04:00 PM ---",
+      "--- TICKET #00417 | Internal | Opened: 04:30 PM ---",
+      "--- END OF LOG ---"
+    ],
+    "quarantine_count": 12
+  }
+}
